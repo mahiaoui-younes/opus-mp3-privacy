@@ -227,12 +227,12 @@
         <tbody>
           <tr>
             <td><strong>Notifications</strong><br><code>POST_NOTIFICATIONS</code> (Android 13 and newer)</td>
-            <td>To show the progress of a conversion and the player controls, and to tell you when a batch has finished while the App is in the background.</td>
+            <td>To show the progress of a conversion, and to tell you when a batch has finished while the App is in the background.</td>
             <td>Optional. If you deny it, the App keeps working.</td>
           </tr>
           <tr>
-            <td><strong>Foreground service and wake lock</strong><br><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code></td>
-            <td>To finish a conversion you started, or to keep playing the file you are listening to, after you leave the App or turn the screen off. A notification is shown during that time, with a button to stop it.</td>
+            <td><strong>Foreground service and wake lock</strong><br><code>FOREGROUND_SERVICE</code>, <code>WAKE_LOCK</code></td>
+            <td>To go on with a conversion you started for a few minutes after you leave the App or turn the screen off. A notification is shown during that time, with a button to stop it.</td>
             <td>Part of normal app behaviour. Nothing runs in the background unless you started it.</td>
           </tr>
           <tr>
